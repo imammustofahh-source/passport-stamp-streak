@@ -1,4 +1,4 @@
-"""AgentQuest idea: streaks become passport stamps."""
+"""AgentQuest idea entry: streaks become passport stamps."""
 
 import os
 from pathlib import Path
